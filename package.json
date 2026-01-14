@@ -1,0 +1,19 @@
+{
+  "name": "13_35_01",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "format": "pnpm run format:dprint && pnpm run format:prettier",
+    "format:dprint": "rm -rf output_dprint && cp -r input/ output_dprint/ && dprint fmt output_dprint/*",
+    "format:prettier": "rm -rf output_prettier && cp -r input/ output_prettier/ && prettier --write output_prettier/"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.11.0",
+  "devDependencies": {
+    "dprint": "^0.51.1",
+    "prettier": "^3.7.4"
+  }
+}
